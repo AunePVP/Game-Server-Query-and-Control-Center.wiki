@@ -24,8 +24,9 @@ CREATE TABLE users (
 );
 ```
 
-Move to the folder on your webserver and edit the config.php file.
+Move to the html on your webserver and edit the config.php file.
 ```
+cd html
 sudo nano config.php
 ```
 Search for this and edit it as described in the file.
