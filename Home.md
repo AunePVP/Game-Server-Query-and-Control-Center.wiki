@@ -4,6 +4,7 @@ Welcome to the Game-Server-Query-and-Control-Center wiki!
 * Webserver
 * PHP
 * Mysql
+* Steam Web API Key (You will create one later if you follow these instructions)
 ## Install instructions
 First you need to create a database. Login to mysql with `sudo mysql`<br>
 Then create a new database. Edit `db_name` with your own chosen name.
