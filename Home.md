@@ -24,6 +24,13 @@ CREATE TABLE users (
 );
 ```
 
-
-
-
+Move to the folder on your webserver and edit the config.php file. Search for this and edit it as described in the file.
+```
+define('DB_SERVER', 'localhost');
+define('DB_USERNAME', 'root');
+define('DB_PASSWORD', '');
+define('DB_NAME', 'demo');
+```
+```
+sudo nano config.php
+```
