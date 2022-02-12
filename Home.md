@@ -24,10 +24,11 @@ CREATE TABLE users (
 );
 ```
 
-Move to the folder on your webserver and edit the config.php file. Search for this and edit it as described in the file.
+Move to the folder on your webserver and edit the config.php file.
 ```
 sudo nano config.php
 ```
+Search for this and edit it as described in the file.
 ```
 define('DB_SERVER', 'localhost');
 define('DB_USERNAME', 'root');
