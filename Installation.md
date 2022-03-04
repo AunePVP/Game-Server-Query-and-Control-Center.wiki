@@ -23,10 +23,10 @@ Move to the html on your webserver and edit the config.php file.
 cd html
 sudo nano config.php
 ```
-Search for this and edit it as described in the file.
+Search for this and edit it as described in the file. Dont forget to change "YourSavePassword" to a save password.
 ```
 define('DB_SERVER', 'localhost');
 define('DB_USERNAME', 'root');
-define('DB_PASSWORD', '');
+define('DB_PASSWORD', 'YourSavePassword');
 define('DB_NAME', 'demo');
 ```
