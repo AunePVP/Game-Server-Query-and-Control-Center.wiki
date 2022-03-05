@@ -30,3 +30,10 @@ define('DB_USERNAME', 'root');
 define('DB_PASSWORD', 'YourSavePassword');
 define('DB_NAME', 'demo');
 ```
+## Settings
+
+## Add your own server.
+Now you need your Battlemetrics Server_ID. First create an account [here](https://www.battlemetrics.com/account/register).
+After you created your account, go to [this](https://www.battlemetrics.com/servers/add) link and follow the instructions.<br>
+Now look at the link, the website forwarded you. E.g. https://www.battlemetrics.com/servers/ark/xxxxxx.<br>
+Set this number in your `serverconf.php` file.
