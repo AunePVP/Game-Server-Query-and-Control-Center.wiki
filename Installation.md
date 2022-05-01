@@ -26,7 +26,7 @@ sudo nano config.php
 Search for this and edit it as described in the file. Dont forget to change "YourSavePassword" to a save password.
 ```
 define('DB_SERVER', 'localhost');
-define('DB_USERNAME', 'root');
+define('DB_USERNAME', 'user');
 define('DB_PASSWORD', 'YourSavePassword');
 define('DB_NAME', 'demo');
 ```
