@@ -6,7 +6,7 @@ CREATE DATABASE db_name;
 ```
 Select the table. Use the name you chose instead of `db_name`.
 ```
-use db_name;
+USE db_name;
 ```
 After this you need to create a table.
 ```
