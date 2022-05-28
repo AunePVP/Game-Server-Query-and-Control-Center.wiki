@@ -30,6 +30,9 @@ define('DB_USERNAME', 'user');
 define('DB_PASSWORD', 'YourSavePassword');
 define('DB_NAME', 'demo');
 ```
+## Cronjob
+type crontab -e and insert this line:
+```* * * * * cd /path/to/directory/query/&& php -f cron.php > /dev/null 2>&1```
 ## Settings
 
 ## Add your own server.
