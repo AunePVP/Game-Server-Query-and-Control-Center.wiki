@@ -1,5 +1,5 @@
-<img width="1440" alt="Screen Shot 2022-05-30 at 23 26 12" src="https://user-images.githubusercontent.com/67545895/171193116-794c7917-25d7-4947-bab7-36651b500a61.png">
-
-<img width="1440" alt="Screen Shot 2022-05-25 at 20 22 32" src="https://user-images.githubusercontent.com/67545895/170409558-513d8a6a-89e6-43c7-a424-13332d78d883.png">
-
-<img width="600" alt="GSQCC on IOS" src="https://user-images.githubusercontent.com/67545895/171194221-d1a34234-bab7-47e6-b50b-f96f67afd9c7.PNG">
+| <img width="1440" alt="Screen Shot 2022-06-05 at 21 25 39" src="https://user-images.githubusercontent.com/67545895/172096649-74fa1f65-d1bf-43bd-99f2-a0ee6b2906c8.png">  | <img width="1440" alt="Screen Shot 2022-06-05 at 21 26 15" src="https://user-images.githubusercontent.com/67545895/172096411-86b8529c-653a-4669-a845-540178679375.png">  |
+|---|---|
+| <img width="1440" alt="Screen Shot 2022-06-05 at 21 27 45" src="https://user-images.githubusercontent.com/67545895/172096676-4c295629-7f27-4872-a97f-8699b18cb883.png"> | <img width="1440" alt="Screen Shot 2022-06-05 at 21 26 45" src="https://user-images.githubusercontent.com/67545895/172096682-9b8f9bca-9015-4819-acbf-18186e4fd2e2.png"> |
+| <img width="1440" alt="Screen Shot 2022-06-05 at 21 28 14" src="https://user-images.githubusercontent.com/67545895/172097322-79c7bf6c-e4bb-470a-9dd2-38902d54d1c7.jpg"> | <img width="1440" alt="Screen Shot 2022-06-05 at 21 28 14" src="https://user-images.githubusercontent.com/67545895/172097458-3ef9b140-d6c7-45f4-9df3-a7a3f8113312.png"> |
+| <img height="600" alt="GSQCC on IOS" src="https://user-images.githubusercontent.com/67545895/171194221-d1a34234-bab7-47e6-b50b-f96f67afd9c7.PNG"> | <img width="1440" alt="Screen Shot 2022-05-25 at 20 22 32" src="https://user-images.githubusercontent.com/67545895/170409558-513d8a6a-89e6-43c7-a424-13332d78d883.png"> |
