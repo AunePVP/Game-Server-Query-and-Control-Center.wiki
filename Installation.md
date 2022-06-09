@@ -16,7 +16,6 @@ CREATE TABLE users (
     password VARCHAR(100) NOT NULL, 
     server JSON NOT NULL 
 );
-
 ```
 
 Move to the html on your webserver and edit the config.php file.
