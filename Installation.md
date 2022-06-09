@@ -1,4 +1,4 @@
-## Install instructions
+## Walktrough
 First you need to create a database. Login to mysql with `sudo mysql`<br>
 Then create a new database. Edit `db_name` with your own chosen name.
 ```
