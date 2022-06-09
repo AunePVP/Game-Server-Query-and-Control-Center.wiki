@@ -11,11 +11,12 @@ USE db_name;
 After this you need to create a table.
 ```
 CREATE TABLE users (
-    id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
-    username VARCHAR(50) NOT NULL UNIQUE,
-    password VARCHAR(255) NOT NULL,
-    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    id INT auto_increment PRIMARY KEY AUTO_INCREMENT, 
+    username VARCHAR(100) NOT NULL, 
+    password VARCHAR(100) NOT NULL, 
+    server JSON NOT NULL 
 );
+
 ```
 
 Move to the html on your webserver and edit the config.php file.
