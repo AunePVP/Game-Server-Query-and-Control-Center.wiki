@@ -1,4 +1,13 @@
-## Walktrough
+## Use the installer
+Copy this into your Terminal and press enter.
+```
+bash <(curl -s https://raw.githubusercontent.com/AunePVP/Game-Server-Query-and-Control-Center/main/install.sh)
+```
+Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or ```<Cancel>```, press tab.
+
+<br>
+
+## Manual install walkthrough
 First you need to create a database. Login to mysql with `sudo mysql`<br>
 Then create a new database. Edit `db_name` with your own chosen name.
 ```
@@ -34,9 +43,3 @@ define('DB_NAME', 'demo');
 type crontab -e and insert this line:
 ```* * * * * cd /path/to/directory/query/&& php -f cron.php > /dev/null 2>&1```
 ## Settings
-
-## Add your own server.
-Now you need your Battlemetrics Server_ID. First create an account [here](https://www.battlemetrics.com/account/register).
-After you created your account, go to [this](https://www.battlemetrics.com/servers/add) link and follow the instructions.<br>
-Now look at the link, the website forwarded you. E.g. https://www.battlemetrics.com/servers/ark/xxxxxx.<br>
-Set this number in your `serverconf.php` file.
