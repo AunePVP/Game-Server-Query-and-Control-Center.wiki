@@ -7,37 +7,65 @@ Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or 
 
 <br>
 
-## Manual install walkthrough
-First you need to create a database. Login to mysql with `sudo mysql`<br>
-Then create a new database. Edit `db_name` with your own chosen name.
+## Manual installation guide
+
+Make sure, you have everything required installed.
+* Webserver 
+```nginx -v``` or ```apache2 -v```
+* PHP (7.4 or newer)
+```php -v```
+* php-mbstring
+```php -m```
+* Curl
+```curl --version```
+* Mysql
+```mysql --version```
+
+#### Download and prepare the files.
+Download the latest release [here](https://github.com/AunePVP/Game-Server-Query-and-Control-Center/releases) and move it to your web server directory **or** use your terminal:
 ```
-CREATE DATABASE db_name;
+cd </path/to/web-server/>
 ```
-Select the table. Use the name you chose instead of `db_name`.
 ```
-USE db_name;
+LOCATION=$(curl -s https://api.github.com/repos/AunePVP/Game-Server-Query-and-Control-Center/releases/latest \
+| grep "zipball_url" \
+| awk '{ print $2 }' \
+| sed 's/,$//'       \
+| sed 's/"//g' )     \
+; curl -L -o download.zip $LOCATION
 ```
-After this you need to create a table.
+Unzip and delete the file
 ```
-CREATE TABLE users (
-    id INT auto_increment PRIMARY KEY AUTO_INCREMENT, 
-    username VARCHAR(100) NOT NULL, 
-    password VARCHAR(100) NOT NULL, 
-    server JSON NOT NULL 
-);
+sudo unzip <filename>.zip && rm <filename>.zip
+```
+Create two required folders
+```
+mkdir <nameofdirectory>/query/cron
+mkdir <nameofdirectory>/query/cron/cache
+```
+Set the correct permissions for the files
+```
+find <nameofdirectory> -type d -exec chmod 770 {} \;
+find <nameofdirectory> -type f -exec chmod 640 {} \;
+find <nameofdirectory>/html/type/arkse/ -type f -exec chmod 660 {} \;
+```
+Determine the user the web server is running as. (most likely **www-data**) Give the web server access to the files. 
+```
+sudo chown -R $USER:<webserverusername> <nameofdirectory>
+```
+If you don't want to run the web app in it's on directory (https://yourdomain.com/Game-Server-Query-and-Control-Center-1.0.0-alpha/index.php), move every file and directory into the current folder.
+```
+mv <nameofdirectory>/* .
+rm -r <nameofdirectory>;
+```
+#### Create database
+Log in to mysql
+```
+sudo mysql
+```
+Do you have a mysql user? If not:
 ```
 
-Move to the html on your webserver and edit the config.php file.
-```
-cd html
-sudo nano config.php
-```
-Search for this and edit it as described in the file. Dont forget to change "YourSavePassword" to a save password.
-```
-define('DB_SERVER', 'localhost');
-define('DB_USERNAME', 'user');
-define('DB_PASSWORD', 'YourSavePassword');
-define('DB_NAME', 'demo');
 ```
 ## Cronjob
 type crontab -e and insert this line:
