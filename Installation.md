@@ -93,8 +93,17 @@ exit
 
 ## Web configuration
 Go to your Webbrowser and type in your Domain/IP. If your website is stored in an extra directory as described earlier, add the directory name to your input. ```https://yourdomain/<directoryname>```
-The website will automatically redirect you to the installation page. Enter your Steam Web API Key, and your Database credentials. Test the connection. If the connection succeed, click on submit. Now your going to create an admin user. Enter a safe password and click on submit. 
+The website will automatically redirect you to the installation page.
 
+Enter your Steam Web API Key, and your Database credentials. Test the connection. If the connection succeed, click on submit.
+
+Now your going to create an admin user. Enter a safe password and click on submit.
+You get redirected to the 
+start page. Click on the user image in the top right corner and click on Server in in the left. Click on Add a server and fill out the form.
+If Rcon is disabled, use 0 as Rcon Port.
+
+#### IMPORTANT!
+If you're trying to add a Minecraft Server and your server doesn't support the query protocol, use 0 as query port.
 ## Cronjob
 type crontab -e and insert this line:
 ```* * * * * cd /path/to/directory/query/&& php -f cron.php > /dev/null 2>&1```
