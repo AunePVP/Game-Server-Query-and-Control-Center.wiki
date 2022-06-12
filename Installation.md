@@ -3,7 +3,7 @@ Copy this into your Terminal and press enter.
 ```
 bash <(curl -s https://raw.githubusercontent.com/AunePVP/Game-Server-Query-and-Control-Center/main/install.sh)
 ```
-Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or ```<Cancel>```, press tab. <br>After completing all steps, move to [this part]( https://github.com/AunePVP/Game-Server-Query-and-Control-Center/wiki/Installation#web-configuration) of the walkthrough.
+Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or ```<Cancel>```, press tab. <br>After completing all steps, move to [Web configuration.]( https://github.com/AunePVP/Game-Server-Query-and-Control-Center/wiki/Installation#web-configuration)
 
 <br>
 
@@ -92,6 +92,8 @@ exit
 
 
 ## Web configuration
+Go to your Webbrowser and type in your Domain/IP. If your website is stored in an extra directory as described earlier, add the directory name to your input. ```https://yourdomain/<directoryname>```
+The website will automatically redirect you to the installation page. Enter your Steam Web API Key, and your Database credentials. Test the connection. If the connection succeed, click on submit. Now your going to create an admin user. Enter a safe password and click on submit. 
 
 ## Cronjob
 type crontab -e and insert this line:
