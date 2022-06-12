@@ -3,7 +3,7 @@ Copy this into your Terminal and press enter.
 ```
 bash <(curl -s https://raw.githubusercontent.com/AunePVP/Game-Server-Query-and-Control-Center/main/install.sh)
 ```
-Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or ```<Cancel>```, press tab. <br>After completing all steps, move to [this part]( https://github.com/AunePVP/Game-Server-Query-and-Control-Center/wiki/Installation/_edit#web-configuration) of the walkthrough.
+Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or ```<Cancel>```, press tab. <br>After completing all steps, move to [this part]( https://github.com/AunePVP/Game-Server-Query-and-Control-Center/wiki/Installation#web-configuration) of the walkthrough.
 
 <br>
 
