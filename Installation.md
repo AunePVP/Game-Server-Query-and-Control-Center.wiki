@@ -17,8 +17,8 @@ Make sure, you have everything required installed.
 ```php -v```
 * php-mbstring
 ```php -m```
-* Curl
-```curl --version```
+* Git
+```git --version```
 * Mysql
 ```mysql --version```
 
