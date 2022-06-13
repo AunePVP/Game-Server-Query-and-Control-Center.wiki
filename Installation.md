@@ -8,7 +8,8 @@ Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or 
 <br>
 
 ## Manual installation guide
-#### Replace everything between ```<``` and ```>``` e.g. *(</path/to/web-server/> to /var/www/tracker)*
+**Replace everything between ```<``` and ```>``` e.g. *(</path/to/web-server/> to /var/www/tracker)***
+
 Make sure, you have everything required installed.
 * Webserver 
 ```nginx -v``` or ```apache2 -v```
