@@ -8,7 +8,7 @@ Navigate with your arrow keys and press enter to submit. To focus ```<Ok>``` or 
 <br>
 
 ## Manual installation guide
-
+#### Replace everything between ```<``` and ```>``` e.g. *(</path/to/web-server/> to /var/www/tracker)*
 Make sure, you have everything required installed.
 * Webserver 
 ```nginx -v``` or ```apache2 -v```
@@ -27,22 +27,11 @@ Download the latest release [here](https://github.com/AunePVP/Game-Server-Query-
 cd </path/to/web-server/>
 ```
 ```
-LOCATION=$(curl -s https://api.github.com/repos/AunePVP/Game-Server-Query-and-Control-Center/releases/latest \
-| grep "zipball_url" \
-| awk '{ print $2 }' \
-| sed 's/,$//'       \
-| sed 's/"//g' )     \
-; curl -L -o download.zip $LOCATION
+git clone https://github.com/AunePVP/Game-Server-Query-and-Control-Center
 ```
-Unzip and delete the file
+Create a config file
 ```
-sudo unzip <filename>.zip && rm <filename>.zip
-```
-Create two required folders and a config file
-```
-mkdir <nameofdirectory>/query/cron
-mkdir <nameofdirectory>/query/cron/cache
-echo "<?php" > html/config.php
+echo "<?php" > <nameofdirectory/>html/config.php
 ```
 Set the correct permissions for the files
 ```
