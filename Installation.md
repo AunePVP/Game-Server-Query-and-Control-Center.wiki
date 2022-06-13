@@ -78,8 +78,7 @@ Exit mysql
 ```
 exit
 ```
-<br>
-Now continue with the web configuration
+Now continue with the web configuration<br><br>
 
 ## Web configuration
 Go to your Webbrowser and type in your Domain/IP. If your website is stored in an extra directory as described earlier, add the directory name to your input. ```https://yourdomain/<directoryname>```
