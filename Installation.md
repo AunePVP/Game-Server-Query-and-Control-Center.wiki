@@ -87,7 +87,8 @@ The website will automatically redirect you to the installation page.
 Enter your Steam Web API Key, and your Database credentials. Test the connection. If the connection succeed, click on submit.
 
 Now your going to create an admin user. Enter a secure password and click on submit.
-You get redirected to the start page.<br>Click on *Login* in the top right corner and click on Server in in the left.<br>Click on Add a server and fill out the form.
+You get redirected to the start page.<br>Click on *Login* in the top right corner.<br>
+After logging in click on the user avatar in the top right corner and click on Server in in the left.<br>Click on Add a server and fill out the form.
 If Rcon is disabled, use 0 as Rcon Port.
 
 **IMPORTANT!**<br>
