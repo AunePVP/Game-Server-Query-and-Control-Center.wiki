@@ -92,9 +92,8 @@ You get redirected to the
 start page. Click on the user image in the top right corner and click on Server in in the left. Click on Add a server and fill out the form.
 If Rcon is disabled, use 0 as Rcon Port.
 
-#### IMPORTANT!
+**IMPORTANT!**<br>
 If you're trying to add a Minecraft Server and your server doesn't support the query protocol, use 0 as query port.
 ## Cronjob
 type crontab -e and insert this line:
 ```* * * * * cd /path/to/directory/query/&& php -f cron.php > /dev/null 2>&1```
-## Settings
