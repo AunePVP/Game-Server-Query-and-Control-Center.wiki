@@ -12,4 +12,3 @@ _Command to restart the server e.g._<br>`./arkserver restart`
 _Command to backup the server e.g._<br>`./arkserver backup`
 ### Update Command
 _Command to update the server e.g._<br>`./arkserver update`
-### start Command
