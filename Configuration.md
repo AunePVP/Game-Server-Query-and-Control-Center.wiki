@@ -18,6 +18,19 @@ $sstart = "<command to start the server>";
 $sstop = "<command to stop the server>";
 $srestart = "<command to restart the server>";
 $sbackup = "<command to backup the server>";
-$supdate = "<command to update the server>";```
-# Settings
+$supdate = "<command to update the server>";
+```
 
+# See logs and live console (Will be in the next release)
+**There are three ways, how to retrieve the logs from your external game-server.**
+- SCP Copy
+- Rsyslog
+- Lightweight webserver on the remot machine
+
+**SCP** is not recommended. It is the easiest to setup, though.
+If there are only one or two people watching the logs at the same time, you can use SCP without any doubt. If there are more than two or three users, at the same time, I wouldn't recommend using SCP for retrieving the live logs.<br>
+**Rsyslog** is lightning fast and requires way less performance than using SCP. It's harder to setup though and I won't explain how to setup.<br>
+**Webserver** is also fast. The webserver on the remote machine exposes the logs to the web, if the ip address matches with the set address. I recommend this way, as it is easy to setup and fast. 
+
+
+# Settings
