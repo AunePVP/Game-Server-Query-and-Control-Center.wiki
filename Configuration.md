@@ -1,11 +1,11 @@
 # Control a game server from the web
-### In order to control your own game-server from the website, you need to create an ssh key and store the commands to control the server in a php file.
+**In order to control your own game-server from the website, you need to create an ssh key and store the commands to control the server in a php file.**
 #### Create a file in html/server
 ```
 touch <ServerID>.php
 sudo chmod 640 <username>:<webserverusername>
 ```
-#### Now open the file and add all the lines and replace everything between `<` and `>` with your data.
+**Now open the file and add all the lines and replace everything between `<` and `>` with your data.**
 ```
 <?php
 $sip = '<server ip>';
