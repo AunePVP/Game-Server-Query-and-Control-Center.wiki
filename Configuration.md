@@ -5,20 +5,25 @@
 touch <ServerID>.php
 sudo chmod 640 <username>:<webserverusername>
 ```
-**Now open the file and add all the lines and replace everything between `<` and `>` with your data.**
-```
+**Now open the file and add all the lines and replace everything with your data.**
+```php
 <?php
-$sip = '<server ip>';
-$sport = <your ssh port (most likely 22)>;
-$susername = '<the username of your ssh connection>';
-$keypathpub = '<the path where the public key is stored>';
-$keypath = 'the path, where the private key is stored';
+$sip = 'example.com'; // IP or Domain of the game-server
+$sport = 22; // SSH Port of the game-server
+$susername = 'gameserver'; // User, who controls the server
+$keypathpub = '/var/www/.ssh/idgsever_rsa.pub'; // Path to local ssh public key
+$keypath = '/var/www/.ssh/idgsever_rsa'; // Path to local ssh private key
 // Commands \\
-$sstart = "<command to start the server>";
-$sstop = "<command to stop the server>";
-$srestart = "<command to restart the server>";
-$sbackup = "<command to backup the server>";
-$supdate = "<command to update the server>";
+$sstart = "./vhserver start"; // Command to start the server
+$sstop = "./vhserver stop"; // Command to stop the server
+$srestart = "./vhserver restart"; // Command to restart the server
+$sbackup = "./vhserver backup"; // Command to back up the server
+$supdate = "./vhserver update"; // Command to update the server
+
+// LOG \\
+$logtype = "path"; // Choose scp or path
+# $logpath = ""; // Remove the #, if you get the log from a log file (/var/log/remotelogs/vhserver-console.log)
+# $scpcommand = ""; // Remove the #, if you get the log with scp (cat log/console/vhserver-console.log)
 ```
 
 # See logs and live console (Will be in the next release)
